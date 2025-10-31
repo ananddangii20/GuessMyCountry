@@ -1,0 +1,96 @@
+body{
+    background: linear-gradient(180deg, #007bff 0%, #00b4d8 100%);
+  background-attachment: fixed;
+      color: white;
+}
+
+h1{
+      font-family: 'Luckiest Guy', cursive;
+       text-shadow: 5px 5px 8px rgba(0, 0, 0, 0.3);
+       color: yellow;
+       font-size: 500%;
+}
+.inputdiv{
+    width:fit-content;
+    margin: auto;
+  margin-top: 30px;
+}
+
+#username{
+    border-radius: 10px;
+    height: 35px;
+    width: 450PX;
+    background-color: rgb(218, 218, 218);
+    font-size: 15px;
+        border: 2px solid black;
+}
+
+#startbt{
+    height: 40px;
+    border-radius: 10px;
+    background-color: rgb(29, 174, 41);
+    width: 100px;
+    color: aliceblue;
+    font-size: 18px;
+    border: 2px solid black;
+}
+
+
+#startbt:hover{
+    cursor: pointer;
+}
+#display{
+   
+    width: fit-content;
+    margin: auto;
+    margin-top: 35px;
+    font-size: larger;
+
+}
+
+.hero{
+    width: fit-content;
+      margin: auto;
+      margin-top: 150px;
+      height: fit-content;
+      align-items: center;
+    
+}
+
+.hero h1 {
+  margin-bottom: 5px;
+}
+
+.hero p {
+  margin-top: 0; 
+  font-family: cursive;
+  font-size: 150%;
+  align-self: center;
+  justify-self: center;
+}
+
+.earth {
+    position: fixed;
+    bottom: -80px;
+    width: 250px;
+    height: 250px;
+    opacity: 0.8;
+    animation: rotate 20s linear infinite;
+  }
+
+  .earth.left { left: -80px; }
+  .earth.right { right: -80px; transform: scaleX(-1); }
+
+  @keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  .foot{
+    width: fit-content;
+    justify-self: center;
+   margin-top: 280px;
+   color: gray;
+   display: flex;
+   gap: 30px;
+  }
